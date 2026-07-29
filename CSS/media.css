@@ -1,0 +1,28 @@
+@media (min-width: 48rem) {
+  .img-holder {
+    height: 100% !important;
+  }
+  .fs-md-4 {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  .fs-md-5 {
+    font-size: 1.25rem;
+    line-height: 1.4;
+  }
+  .small-md {
+    font-size: 0.875rem;
+  }
+
+  .py-md-7 {
+    padding-block: 0.75rem;
+  }
+
+  .nav-tabs .nav-link {
+    font-size: 1rem;
+    padding: 0 0 8px 0;
+  }
+  .nav-tabs .nav-link i {
+    font-size: 0.85rem;
+  }
+}
