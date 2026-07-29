@@ -413,6 +413,7 @@ const generateTipsList = function (tips) {
   });
   tipsList.innerHTML = list.join("");
 };
+displayMeal();
 document.addEventListener("DOMContentLoaded", displayMeal);
 btn.addEventListener("click", () => {
   displayMeal();
